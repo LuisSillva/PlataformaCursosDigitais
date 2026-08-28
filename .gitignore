@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+.env
+.env.local
+.env.*.local
+
+*.db
+*.sqlite3
+
+docker-compose.override.yml
